@@ -1,0 +1,93 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #e2e8f0;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.auth-card input,
+.profile-card input,
+.profile-card textarea,
+.profile-card select {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 16px;
+  margin-top: 10px;
+  margin-right: 10px;
+  background-color: #1e3a8a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #374ba0;
+}
+
+.research-section {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-card {
+  flex: 1;
+  min-width: 280px;
+}
+
+.output-card {
+  flex: 2;
+  min-width: 300px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+select {
+  margin-top: 10px;
+}
+
+p {
+  margin: 10px 0;
+}
+
+label {
+  margin-right: 15px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .research-section {
+    flex-direction: column;
+  }
+}
